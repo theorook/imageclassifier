@@ -1,13 +1,13 @@
 # Cat vs Dog Image Classifier
-This personal project directly acts on my interest in artificial intelligence/machine learning to build an accurate image classifier, using both TensorFlow and transfer learning skills to classify unseen images as either cats or dogs. The project allowed me to gain a deeper insight into the architecture behind machine learning, as well as the process in preproccessing data and training a model (Backend vs Frontend).
+This personal project directly acts on my interest in artificial intelligence/machine learning to build an accurate image classifier, using both TensorFlow and transfer learning skills to classify unseen images as either cats or dogs. The project allowed me to gain a deeper insight into the architecture behind machine learning, as well as the process in preprocessing data and training a model (Backend vs Frontend).
 
 ---
 
 ## Features
-- Image perprocessing and resizing
+- Image preprocessing and resizing
 - 80/10/10 training, validation and test split
 - Transfer learning using MobileNetV2
-- Binary classification using a sigmoid ouptut layer
+- Binary classification using a sigmoid output layer
 - Model evaluation using test accuracy
 - Confusion matrix for performance analysis
 - Training and validation accuracy line graphs
@@ -27,7 +27,7 @@ The data was split into:
 - 10% validation data
 - 10% test data
 
-Additionally, preprocesing techniques were used to resize RGB colour images to a suitable 224x224 pixels in batches of 32 before being passed into the model; this both improves efficacy and efficiency in the 5 epoch training cycle, reducing local resource usage and allowing for higher test accuracy. 
+Additionally, preprocessing techniques were used to resize RGB colour images to a suitable 224x224 pixels in batches of 32 before being passed into the model; this both improves efficacy and efficiency in the 5 epoch training cycle, reducing local resource usage and allowing for higher test accuracy. 
 
 ---
 
